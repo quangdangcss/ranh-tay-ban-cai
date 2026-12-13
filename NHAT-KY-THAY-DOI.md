@@ -1,0 +1,38 @@
+# Nhật ký thay đổi Rảnh Tay
+
+Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
+
+## 0.10.0 — 13/12/2026
+
+**Miễn phí từ bản này.**
+
+- **Mở là dùng:** bỏ bước xin mã kích hoạt.
+- **Hướng dẫn thiết lập lần đầu 7 bước (khoảng 40 phút):** nút "Bắt đầu ngay" ở trên cùng. Rảnh Tay cùng anh/chị lần lượt:
+  1. kiểm tra máy;
+  2. lập hồ sơ doanh nghiệp từ fanpage và website (nối Google Drive nếu muốn, có hướng dẫn xem bảng Google Sheet);
+  3. logo, 3 màu và quy tắc cho poster;
+  4. khóa Gemini và GPT (không bắt buộc, có hướng dẫn từng bước);
+  5. chọn trang để học ý tưởng và tiêu chí quét;
+  6. kết nối Facebook và TikTok;
+  7. viết 3 bài mẫu có poster để anh/chị sửa, Rảnh Tay học theo chỗ anh/chị sửa.
+- **Khóa Gemini, GPT dán vào ô riêng** trong khung trò chuyện, không thành tin nhắn. Lỡ dán khóa vào ô nhắn thường thì Rảnh Tay chặn lại và hỏi có lưu làm khóa không.
+- **Đọc fanpage và website kỹ hơn** khi lập hồ sơ: đánh giá, Reels, bài ghim, ảnh bìa, quảng cáo đang chạy, nhiều trang website hơn.
+- **Màn Ảnh và video** sắp lại thành 5 bước theo đúng thứ tự làm.
+- **Kho ảnh** lấy được cả một thư mục Google Drive (cả thư mục con, ảnh HEIC của iPhone tự đổi sang JPG), lần sau chỉ lấy ảnh mới.
+- **Ý tưởng bài viết có mức sàn:** chỉ lấy bài thật sự nhiều người xem (video từ 5.000 lượt xem, bài thường từ 50 tương tác). Nhắn Rảnh Tay để đổi mức này.
+
+**Cũng có trong bản này** (các bản 0.7 đến 0.9 chỉ dùng nội bộ, nay phát cùng 0.10.0):
+
+- **Trò chuyện:** câu hỏi dạng nút bấm, gợi ý câu nhắn tiếp (bấm Tab), các cuộc trò chuyện chia theo việc, nhờ Rảnh Tay làm hộ ngay trong chat (tạo ảnh, viết thêm bản, làm video…).
+- **Ý tưởng có căn cứ:** chỉ lấy bài nổi bật hơn hẳn mức thường của trang, kèm số tương tác, điểm và bình luận tiêu biểu; nhớ ý anh/chị đã bỏ để không gợi ý lại.
+- **Poster:** thư viện bố cục, yêu cầu thiết kế viết trước khi vẽ, học phong cách từ poster mẫu, tự soát chữ tiếng Việt trên ảnh.
+- **Seeding trong nhóm:** bình luận đưa giải pháp thay vì quảng cáo, câu kết thay đổi, không bình luận trùng bài trong 30 ngày, nhịp nghỉ an toàn theo từng nick.
+- **Duyệt bài qua Telegram** bằng nút bấm (bật khi cần); báo cáo hôm qua và sổ lỗi ở Bàn làm việc.
+- **Tùy chọn nội dung** (mặc định tắt): bài quảng cáo thường trực, bản tin định kỳ, bản cho Zalo, Gemini viết nháp để Rảnh Tay soát.
+- **Video:** giọng đọc tiếng Việt (cần khóa GPT), phụ đề chạy theo giọng, nhạc nền, bản chia sẻ cắt cảnh kêu gọi.
+
+## 0.6.0 — 11/12/2026
+
+- Tự tạo ảnh cho mọi bài; bấm ảnh để xem to.
+- Kho ảnh chỉ chứa ảnh anh/chị đưa lên; ảnh trong kho dùng làm nguyên liệu cho poster.
+- Lưu bài, ảnh, video lên Google Drive theo 5 thư mục.

@@ -1,0 +1,43 @@
+name: Báo lỗi
+description: Rảnh Tay chạy sai, báo lỗi hoặc không mở được
+title: "[Lỗi] "
+labels: ["loi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn anh/chị đã báo lỗi. Mục Issues là **công khai**: đừng dán khóa API, mật khẩu, mã bot Telegram, số điện thoại hay dữ liệu của khách hàng vào đây.
+        Rảnh Tay là phần mềm miễn phí; báo lỗi không làm phát sinh nghĩa vụ hỗ trợ (xem Điều khoản sử dụng, mục 1.3).
+  - type: input
+    id: phien-ban
+    attributes:
+      label: Phiên bản Rảnh Tay
+      description: Xem ở màn Cài đặt, dòng "Phiên bản"
+      placeholder: "0.10.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10", "Khác"]
+    validations:
+      required: true
+  - type: textarea
+    id: lam-gi
+    attributes:
+      label: Anh/chị đang làm gì thì gặp lỗi?
+      placeholder: "Ví dụ: đang ở bước 4 của Hướng dẫn thiết lập, bấm Lưu khóa thì…"
+    validations:
+      required: true
+  - type: textarea
+    id: thay-gi
+    attributes:
+      label: Rảnh Tay báo gì, hoặc chạy sai thế nào?
+      description: Chép nguyên câu báo lỗi nếu có. Kéo thả ảnh chụp màn hình vào đây (che thông tin riêng trước khi gửi).
+    validations:
+      required: true
+  - type: textarea
+    id: mong-doi
+    attributes:
+      label: Anh/chị mong Rảnh Tay làm gì?

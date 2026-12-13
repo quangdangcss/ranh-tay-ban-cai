@@ -1,0 +1,15 @@
+name: Góp ý, đề xuất tính năng
+description: Ý tưởng để Rảnh Tay tốt hơn
+title: "[Góp ý] "
+labels: ["gop-y"]
+body:
+  - type: textarea
+    id: y-tuong
+    attributes:
+      label: Anh/chị muốn Rảnh Tay làm thêm hoặc làm khác điều gì?
+    validations:
+      required: true
+  - type: textarea
+    id: vi-sao
+    attributes:
+      label: Việc này giúp gì cho công việc của anh/chị?

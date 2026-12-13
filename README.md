@@ -1,22 +1,36 @@
-# Rảnh Tay — bộ cài
+# Rảnh Tay — trợ lý marketing cho doanh nghiệp nhỏ
 
-Trang tải bộ cài Rảnh Tay, trợ lý marketing chạy ngay trên máy tính của doanh nghiệp. **Miễn phí** (từ bản 0.10.0).
+Rảnh Tay chạy ngay trên máy tính của doanh nghiệp: lập hồ sơ từ fanpage, tìm ý tưởng có căn cứ, viết bài, tạo poster và video, hẹn giờ đăng lên Facebook và các kênh khác. **Không có gì được đăng khi anh/chị chưa duyệt.**
+
+**Miễn phí** (từ bản 0.10.0). Dữ liệu nằm trên máy anh/chị, Rảnh Tay dùng gói Claude của chính anh/chị.
+
+![Bàn làm việc của Rảnh Tay](anh/ban-lam-viec.jpg)
 
 ## Tải về
 
-Vào mục **[Releases](../../releases/latest)**, tải file `RanhTay-CaiDat-<phiên bản>.exe`.
+**[Tải bộ cài bản mới nhất](../../releases/latest)**: ở phần **Assets**, bấm vào file `RanhTay-CaiDat-<phiên bản>.exe`.
+
+Cần có:
+
+- Windows 10 hoặc 11;
+- một gói Claude (Pro trở lên) của chính anh/chị;
+- Google Chrome (để Rảnh Tay đọc trang và đăng bài bằng tài khoản anh/chị đã đăng nhập).
 
 ## Cài đặt
 
 1. Bấm đúp vào file vừa tải.
 2. Windows có thể báo "Windows đã bảo vệ máy tính của bạn" (bộ cài chưa có chữ ký số): bấm **Thông tin thêm** → **Vẫn chạy**.
-3. Rảnh Tay mở ra: làm theo màn **Chuẩn bị máy**, rồi bấm **Bắt đầu ngay** để Rảnh Tay hướng dẫn thiết lập (khoảng 40 phút).
+3. Rảnh Tay mở ra: làm theo màn **Chuẩn bị máy**, rồi bấm **Bắt đầu ngay** để Rảnh Tay hướng dẫn thiết lập (7 bước, khoảng 40 phút).
 
-Cần Windows 10 hoặc 11, và một gói Claude của chính anh/chị. Dữ liệu doanh nghiệp nằm trên máy anh/chị, ở thư mục `Tài liệu\RanhTay`.
+![Hướng dẫn thiết lập: nút Bắt đầu ngay](anh/thiet-lap-bat-dau-ngay.jpg)
+
+Bảy bước thiết lập: kiểm tra máy · hồ sơ doanh nghiệp · logo, màu và quy tắc poster · khóa Gemini và GPT (không bắt buộc) · trang học ý tưởng · kết nối Facebook và TikTok · ba bài mẫu.
+
+![Thanh tiến độ 7 bước thiết lập](anh/thiet-lap-7-chang.jpg)
 
 ## Cập nhật
 
-Tải bộ cài bản mới và bấm đúp. Dữ liệu được giữ nguyên.
+Tải bộ cài bản mới và bấm đúp. Dữ liệu được giữ nguyên. Xem có gì mới ở [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md).
 
 ## Kiểm tra file
 
@@ -27,3 +41,17 @@ Get-FileHash .\RanhTay-CaiDat-0.10.0.exe -Algorithm SHA256
 ```
 
 Mã in ra phải trùng với mã trong file `.sha256.txt`.
+
+## Báo lỗi, góp ý
+
+Mở mục **[Issues](../../issues/new/choose)**, chọn **Báo lỗi** hoặc **Góp ý**. Issues là công khai: đừng dán khóa API, mật khẩu hay dữ liệu của khách hàng.
+
+## Điều khoản và dữ liệu
+
+Khi cài và dùng Rảnh Tay, anh/chị đồng ý với các văn bản dưới đây. Xin đọc kỹ, nhất là phần về tài khoản mạng xã hội.
+
+- **[Điều khoản sử dụng](DIEU-KHOAN-SU-DUNG.md):** phần mềm miễn phí, cung cấp nguyên trạng, không bảo hành. Anh/chị tự chịu trách nhiệm về tài khoản và nội dung đăng; tác giả **không chịu trách nhiệm** khi tài khoản Facebook, TikTok hay bất kỳ nền tảng nào bị khóa, hạn chế hay mất dữ liệu.
+- **[Chính sách dữ liệu](CHINH-SACH-DU-LIEU.md):** dữ liệu ở đâu, đi tới những dịch vụ nào.
+- **[Giấy phép phần mềm bên thứ ba](GIAY-PHEP-BEN-THU-BA.md):** FFmpeg (GPL v3) và Node.js (MIT) đi kèm bộ cài.
+
+Rảnh Tay không phải phần mềm mã nguồn mở. Kho này chỉ chứa bộ cài và tài liệu.

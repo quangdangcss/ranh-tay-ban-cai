@@ -1,0 +1,50 @@
+# Chính sách dữ liệu Rảnh Tay
+
+Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.10.0. Đọc cùng [Điều khoản sử dụng](DIEU-KHOAN-SU-DUNG.md).
+
+## Tóm tắt
+
+- Rảnh Tay chạy **trên máy của anh/chị**. Tác giả **không có máy chủ** cho Rảnh Tay và **không nhận, không lưu, không xem** dữ liệu của anh/chị.
+- Rảnh Tay **không gửi thống kê sử dụng, không theo dõi, không quảng cáo**.
+- Dữ liệu chỉ rời khỏi máy khi Rảnh Tay gọi tới **dịch vụ mà chính anh/chị đã chọn và đăng nhập** (Claude, GPT, Gemini, Google Drive, Telegram, các mạng xã hội). Ở đó, dữ liệu theo chính sách của nhà cung cấp dịch vụ đó.
+
+## 1. Rảnh Tay lưu gì, ở đâu
+
+| Dữ liệu | Nơi lưu trên máy |
+|---|---|
+| Hồ sơ doanh nghiệp, bài viết, ý tưởng, ảnh, video, báo cáo, lịch, lịch sử trò chuyện | `Tài liệu\RanhTay` (`%USERPROFILE%\Documents\RanhTay`) |
+| Khóa API (Gemini, GPT), mã bot Telegram | `%APPDATA%\RanhTay`, mã hóa bằng DPAPI của Windows (chỉ tài khoản Windows của anh/chị mở được) |
+| Sổ duyệt (bài nào anh/chị đã bấm duyệt, hẹn giờ lúc nào) | `%LOCALAPPDATA%\RanhTay` |
+
+- Khóa API **không** nằm trong thư mục dữ liệu, không lên Google Drive hay Google Sheet, và Claude chạy trong Rảnh Tay không được phép đọc khóa.
+- Rảnh Tay **không lưu mật khẩu** Facebook, TikTok, Google hay bất kỳ tài khoản nào. Anh/chị tự đăng nhập trong Chrome của mình.
+- Gỡ Rảnh Tay thì chương trình bị xóa, **dữ liệu được giữ lại**. Muốn xóa hẳn, anh/chị tự xóa ba thư mục trên.
+
+## 2. Khi nào dữ liệu rời khỏi máy
+
+| Dịch vụ | Gửi đi những gì | Khi nào |
+|---|---|---|
+| **Anthropic (Claude, Claude Code)** | Tin nhắn của anh/chị, hồ sơ doanh nghiệp, bộ nhớ và quy định riêng, nội dung bài, file anh/chị gửi kèm, nội dung trang web và mạng xã hội Rảnh Tay đọc giúp | Mỗi lượt Rảnh Tay làm việc, bằng tài khoản Claude của anh/chị |
+| **OpenAI (GPT)** | Nội dung bài và yêu cầu thiết kế để tạo poster; lời đọc để tạo giọng cho video; ảnh mẫu khi rút phong cách | Chỉ khi anh/chị đã dán khóa GPT và dùng các tính năng này |
+| **Google Gemini** | Nội dung, ý tưởng để viết thêm một bản bài | Chỉ khi anh/chị đã dán khóa Gemini và dùng tính năng này |
+| **Google Drive, Google Sheets** | Bài, ảnh, video, bản sao lưu hồ sơ | Chỉ khi anh/chị nối Drive hoặc Sheet |
+| **Telegram** | Bài cần duyệt, thông báo | Chỉ khi anh/chị bật duyệt qua Telegram |
+| **Facebook, TikTok, Instagram, Threads, Zalo…** | Bài, bình luận, ảnh, video anh/chị đã duyệt đăng | Chỉ khi anh/chị duyệt hoặc hẹn đăng |
+
+Tác giả không đứng giữa các luồng này và không kiểm soát việc các nhà cung cấp lưu trữ, dùng hay xử lý dữ liệu. Anh/chị nên đọc chính sách của từng nhà cung cấp.
+
+## 3. Dữ liệu của người khác
+
+Khi Rảnh Tay đọc trang, nhóm, bình luận công khai để tìm ý tưởng, Rảnh Tay chỉ ghi những trích dẫn ngắn và không ghi tên người bình luận. Anh/chị chịu trách nhiệm dùng dữ liệu của người khác đúng pháp luật về bảo vệ dữ liệu cá nhân.
+
+## 4. Bảo vệ dữ liệu
+
+Rảnh Tay có các biện pháp cơ bản (khóa mã hóa bằng DPAPI, không đưa khóa và mật khẩu vào lời nhắc gửi Claude, máy chủ nội bộ chỉ nghe trên máy). Tuy vậy, an toàn của dữ liệu phụ thuộc chủ yếu vào máy tính của anh/chị. Anh/chị tự đặt mật khẩu Windows, cài phần mềm diệt virus, sao lưu thư mục `Tài liệu\RanhTay` và không cho người lạ dùng máy. Tác giả không chịu trách nhiệm khi dữ liệu bị mất hay bị lộ (Điều khoản sử dụng, mục 6).
+
+## 5. Thay đổi chính sách
+
+Chính sách này có thể được sửa. Bản mới đăng tại kho GitHub này và có hiệu lực từ ngày đăng.
+
+## 6. Liên hệ
+
+Câu hỏi về dữ liệu: mục [Issues](../../issues) của kho này. Đừng dán khóa API, mật khẩu hay dữ liệu của khách hàng vào Issues, vì Issues là công khai.
