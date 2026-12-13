@@ -2,6 +2,19 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.11.0 — 13/12/2026
+
+- **Gemini viết bài chính:** đã dán khóa Gemini thì mọi bài mới do Gemini viết theo dàn ý của Rảnh Tay, rồi Rảnh Tay đọc lại, sửa chỗ sai. Chưa có khóa Gemini thì Rảnh Tay tự viết như cũ. Gemini lỗi thì giữ bản Rảnh Tay và báo anh/chị.
+- **Một bài nhiều ảnh:** chọn 1–5 ảnh cho một bài. Mỗi ảnh một vai (poster tiêu đề, chi tiết, so sánh, kêu gọi…), cùng màu và kiểu chữ, đăng thành một bài nhiều ảnh. Tạo N ảnh là N lần tính phí vẽ của GPT.
+- **Poster mẫu gửi ngay trong khung trò chuyện:** gửi 2–3 poster anh/chị thích, Rảnh Tay học concept, bố cục để ảnh sau vẽ theo (tối đa 3 poster mẫu).
+- **Bỏ giới hạn 2 việc tốn tiền mỗi lượt.** Thay vào đó, khi hướng dẫn lấy khóa GPT, Gemini, Rảnh Tay nhắc **đặt mức tiêu tối đa**: GPT chỉ nạp ít và tắt tự nạp thêm (auto-reload); Gemini bật trả phí thì đặt ngân sách và email cảnh báo. Sổ tay có khung cảnh báo riêng.
+- **Màu chữ lấy đúng từ logo**, không còn hay đề xuất chữ trắng; chữ đặt trên nền màu đậm vẫn dùng trắng.
+- **Trò chuyện gọn hơn:** câu hỏi dạng nút luôn hiện rõ câu hỏi; sang câu khác thì nút của câu trước tự thu gọn; có nút tròn cuộn nhanh xuống tin mới nhất.
+- **Ô dán khóa** không còn bị trình duyệt tự điền sẵn.
+- **Lời nhắc nhẹ nhàng hơn:** Rảnh Tay nhắc bằng "Rảnh Tay lưu ý: …" thay cho câu kiểu ra lệnh.
+- **Tab Ý tưởng đứng trên Bài viết**, đúng thứ tự làm: ý tưởng trước, bài viết sau.
+- **Đồng ý Điều khoản sử dụng** một lần khi mở app lần đầu.
+
 ## 0.10.0 — 13/12/2026
 
 **Miễn phí từ bản này.**

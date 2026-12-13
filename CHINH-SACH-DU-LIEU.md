@@ -15,6 +15,7 @@ Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.1
 | Hồ sơ doanh nghiệp, bài viết, ý tưởng, ảnh, video, báo cáo, lịch, lịch sử trò chuyện | `Tài liệu\RanhTay` (`%USERPROFILE%\Documents\RanhTay`) |
 | Khóa API (Gemini, GPT), mã bot Telegram | `%APPDATA%\RanhTay`, mã hóa bằng DPAPI của Windows (chỉ tài khoản Windows của anh/chị mở được) |
 | Sổ duyệt (bài nào anh/chị đã bấm duyệt, hẹn giờ lúc nào) | `%LOCALAPPDATA%\RanhTay` |
+| Ghi nhận anh/chị đã đồng ý Điều khoản sử dụng (phiên bản điều khoản, thời điểm) | `%APPDATA%\RanhTay\dong-y-dieu-khoan.json` (từ bản 0.11.0) |
 
 - Khóa API **không** nằm trong thư mục dữ liệu, không lên Google Drive hay Google Sheet, và Claude chạy trong Rảnh Tay không được phép đọc khóa.
 - Rảnh Tay **không lưu mật khẩu** Facebook, TikTok, Google hay bất kỳ tài khoản nào. Anh/chị tự đăng nhập trong Chrome của mình.
@@ -25,8 +26,8 @@ Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.1
 | Dịch vụ | Gửi đi những gì | Khi nào |
 |---|---|---|
 | **Anthropic (Claude, Claude Code)** | Tin nhắn của anh/chị, hồ sơ doanh nghiệp, bộ nhớ và quy định riêng, nội dung bài, file anh/chị gửi kèm, nội dung trang web và mạng xã hội Rảnh Tay đọc giúp | Mỗi lượt Rảnh Tay làm việc, bằng tài khoản Claude của anh/chị |
-| **OpenAI (GPT)** | Nội dung bài và yêu cầu thiết kế để tạo poster; lời đọc để tạo giọng cho video; ảnh mẫu khi rút phong cách | Chỉ khi anh/chị đã dán khóa GPT và dùng các tính năng này |
-| **Google Gemini** | Nội dung, ý tưởng để viết thêm một bản bài | Chỉ khi anh/chị đã dán khóa Gemini và dùng tính năng này |
+| **OpenAI (GPT)** | Nội dung bài và yêu cầu thiết kế để tạo poster (một hoặc nhiều ảnh cho một bài); logo, ảnh trong Kho ảnh và poster mẫu gửi kèm khi vẽ; lời đọc để tạo giọng cho video; poster mẫu khi rút phong cách | Chỉ khi anh/chị đã dán khóa GPT và dùng các tính năng này |
+| **Google Gemini** | Dàn ý và bản nháp bài do Rảnh Tay soạn (gồm thông tin được nói công khai trong hồ sơ doanh nghiệp) để Gemini viết bài chính; nội dung, ý tưởng để viết thêm một bản bài | Từ bản 0.11.0: khi anh/chị đã dán khóa Gemini, mỗi bài mới được gửi Gemini viết. Không dán khóa Gemini thì không gửi gì |
 | **Google Drive, Google Sheets** | Bài, ảnh, video, bản sao lưu hồ sơ | Chỉ khi anh/chị nối Drive hoặc Sheet |
 | **Telegram** | Bài cần duyệt, thông báo | Chỉ khi anh/chị bật duyệt qua Telegram |
 | **Facebook, TikTok, Instagram, Threads, Zalo…** | Bài, bình luận, ảnh, video anh/chị đã duyệt đăng | Chỉ khi anh/chị duyệt hoặc hẹn đăng |
