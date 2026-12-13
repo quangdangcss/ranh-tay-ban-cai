@@ -29,7 +29,7 @@ Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.1
 | **OpenAI (GPT)** | Nội dung bài và yêu cầu thiết kế để tạo poster (một hoặc nhiều ảnh cho một bài); logo, ảnh trong Kho ảnh và poster mẫu gửi kèm khi vẽ; lời đọc để tạo giọng cho video; poster mẫu khi rút phong cách | Chỉ khi anh/chị đã dán khóa GPT và dùng các tính năng này |
 | **Google Gemini** | Dàn ý và bản nháp bài do Rảnh Tay soạn (gồm thông tin được nói công khai trong hồ sơ doanh nghiệp) để Gemini viết bài chính; nội dung, ý tưởng để viết thêm một bản bài | Từ bản 0.11.0: khi anh/chị đã dán khóa Gemini, mỗi bài mới được gửi Gemini viết. Không dán khóa Gemini thì không gửi gì |
 | **Google Drive, Google Sheets** | Bài, ảnh, video, bản sao lưu hồ sơ | Chỉ khi anh/chị nối Drive hoặc Sheet |
-| **Telegram** | Bài cần duyệt, thông báo | Chỉ khi anh/chị bật duyệt qua Telegram |
+| **Telegram** | Bài cần duyệt, thông báo; từ bản 0.12.0 thêm câu trả lời của Rảnh Tay cho lệnh và câu hỏi anh/chị (hoặc người anh/chị cho phép) nhắn tới bot | Chỉ khi anh/chị tự ghép bot Telegram trong app |
 | **Facebook, TikTok, Instagram, Threads, Zalo…** | Bài, bình luận, ảnh, video anh/chị đã duyệt đăng | Chỉ khi anh/chị duyệt hoặc hẹn đăng |
 
 Tác giả không đứng giữa các luồng này và không kiểm soát việc các nhà cung cấp lưu trữ, dùng hay xử lý dữ liệu. Anh/chị nên đọc chính sách của từng nhà cung cấp.

@@ -2,6 +2,15 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.12.0 — 13/12/2026
+
+- **Một bài, nhiều kênh:** trên thẻ bài có hàng "Đăng lên" (Facebook, Threads, Instagram, TikTok). Tích nhiều kênh thì Rảnh Tay viết các bản trong một lượt, mỗi kênh một tab có bộ đếm ký tự. "Duyệt cả bài" chỉ bấm được khi anh/chị đã xem hết các tab. Lịch gộp mỗi bài một ô, có chấm màu theo kênh.
+- **Seeding hội nhóm dùng lại bài đã duyệt:** tích ô "Seeding hội nhóm" là Rảnh Tay đưa đúng chữ và ảnh của bài vào các nhóm anh/chị đã vào, sau bài fanpage. Nhóm không cho đăng bán thì tự bỏ số điện thoại, link và phần liên hệ. Rảnh Tay kiểm đúng nick, đúng nhóm, đúng chữ trước mỗi lần đăng.
+- **Một Chrome cho mọi việc:** màn Kênh và tài khoản chỉ cần xác nhận Chrome có Claude đang đăng nhập đúng tài khoản Google và các mạng xã hội. Bỏ nick phụ.
+- **Dùng Rảnh Tay qua Telegram:** lệnh nhanh, hỏi tự do bằng chữ; việc tốn tiền thì Rảnh Tay hỏi lại bằng nút "Làm". Có thể thêm người chỉ được xem.
+- **Nút gửi tin chỉ điền sẵn câu vào ô nhắn**, anh/chị bấm Enter mới gửi.
+- **Xóa doanh nghiệp** ngay trong khung chuyển doanh nghiệp.
+
 ## 0.11.0 — 13/12/2026
 
 - **Gemini viết bài chính:** đã dán khóa Gemini thì mọi bài mới do Gemini viết theo dàn ý của Rảnh Tay, rồi Rảnh Tay đọc lại, sửa chỗ sai. Chưa có khóa Gemini thì Rảnh Tay tự viết như cũ. Gemini lỗi thì giữ bản Rảnh Tay và báo anh/chị.
