@@ -2,6 +2,13 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.13.0 — 14/12/2026
+
+- **Tab Quy trình** (thay tab Lịch tự động): ghép các việc thành một sơ đồ: tìm ý tưởng → viết bài → tạo ảnh, video, bản cho kênh khác → anh/chị duyệt → đăng → seeding hội nhóm → báo cáo. Mỗi bước ghi rõ dùng công cụ gì. Có sẵn 4 mẫu, hẹn giờ cho quy trình tự chạy hoặc bấm "Chạy ngay". Quy trình nào cũng dừng ở bước "Anh/chị duyệt": không đăng gì khi anh/chị chưa duyệt.
+- **Tạo quy trình bằng tin nhắn:** trong Trò chuyện có nhóm Quy trình. Anh/chị chỉ cần nhắn nhu cầu, ví dụ "mỗi sáng thứ Hai viết 5 bài có ảnh, có bản Threads". Chỗ nào chưa rõ (mấy bài, kênh nào, chạy lúc nào) Rảnh Tay hỏi lại, đủ rồi thì tạo quy trình kèm nút "Xem sơ đồ quy trình". Muốn sửa thì nhắn tiếp.
+- **Tab Ảnh và video gọn hơn:** thiết lập xong logo, concept, ảnh thật thì chỉ còn phần tạo ảnh; nút nhỏ "Thiết lập lại" để mở lại các bước.
+- **Sửa lỗi:** sửa quyền đăng nhóm của nick xong, mở lại bài là ô "Seeding hội nhóm" cập nhật ngay, không cần tải lại trang.
+
 ## 0.12.0 — 13/12/2026
 
 - **Một bài, nhiều kênh:** trên thẻ bài có hàng "Đăng lên" (Facebook, Threads, Instagram, TikTok). Tích nhiều kênh thì Rảnh Tay viết các bản trong một lượt, mỗi kênh một tab có bộ đếm ký tự. "Duyệt cả bài" chỉ bấm được khi anh/chị đã xem hết các tab. Lịch gộp mỗi bài một ô, có chấm màu theo kênh.

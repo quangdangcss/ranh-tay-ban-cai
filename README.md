@@ -37,7 +37,7 @@ Tải bộ cài bản mới và bấm đúp. Dữ liệu được giữ nguyên.
 Mỗi bản có kèm file `.sha256.txt`. Trong PowerShell:
 
 ```powershell
-Get-FileHash .\RanhTay-CaiDat-0.12.0.exe -Algorithm SHA256
+Get-FileHash .\RanhTay-CaiDat-0.13.0.exe -Algorithm SHA256
 ```
 
 Mã in ra phải trùng với mã trong file `.sha256.txt`.
