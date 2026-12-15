@@ -7,6 +7,7 @@ Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../r
 - **Tab Quy trình** (thay tab Lịch tự động): ghép các việc thành một sơ đồ: tìm ý tưởng → viết bài → tạo ảnh, video, bản cho kênh khác → anh/chị duyệt → đăng → seeding hội nhóm → báo cáo. Mỗi bước ghi rõ dùng công cụ gì. Có sẵn 4 mẫu, hẹn giờ cho quy trình tự chạy hoặc bấm "Chạy ngay". Quy trình nào cũng dừng ở bước "Anh/chị duyệt": không đăng gì khi anh/chị chưa duyệt.
 - **Tạo quy trình bằng tin nhắn:** trong Trò chuyện có nhóm Quy trình. Anh/chị chỉ cần nhắn nhu cầu, ví dụ "mỗi sáng thứ Hai viết 5 bài có ảnh, có bản Threads". Chỗ nào chưa rõ (mấy bài, kênh nào, chạy lúc nào) Rảnh Tay hỏi lại, đủ rồi thì tạo quy trình kèm nút "Xem sơ đồ quy trình". Muốn sửa thì nhắn tiếp.
 - **Tab Ảnh và video gọn hơn:** thiết lập xong logo, concept, ảnh thật thì chỉ còn phần tạo ảnh; nút nhỏ "Thiết lập lại" để mở lại các bước.
+- **Mã SHA-256 của `RanhTay-CaiDat-0.13.0.exe`:** `cb65f00d9731ce66ffba6c7f855cad19f87a6aa7ca41dc43c54ab37419261ab5`
 - **Sửa lỗi:** sửa quyền đăng nhóm của nick xong, mở lại bài là ô "Seeding hội nhóm" cập nhật ngay, không cần tải lại trang.
 
 ## 0.12.0 — 13/12/2026

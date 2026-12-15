@@ -6,6 +6,15 @@ Rảnh Tay chạy ngay trên máy tính của doanh nghiệp: lập hồ sơ t�
 
 ![Bàn làm việc của Rảnh Tay](anh/ban-lam-viec.jpg)
 
+## Ai phát hành
+
+Rảnh Tay do **Lê Quang Đăng** làm và phát hành, cá nhân tại Việt Nam. Chưa có công ty, fanpage hay website riêng: **kho GitHub này là nơi phát hành chính thức duy nhất**. Mọi bộ cài thật đều nằm ở mục [Releases](../../releases) của kho `quangdangcss/ranh-tay-ban-cai`, kèm mã SHA-256.
+
+- Chỉ tải từ đúng kho này. File `.exe` ai đó gửi qua Zalo, email hay link rút gọn thì đừng cài; tải lại từ đây.
+- Liên hệ người phát hành: mở một mục ở [Issues](../../issues/new/choose).
+- Bộ cài cài vào thư mục riêng của người dùng (`%LOCALAPPDATA%\Programs\RanhTay`), dữ liệu để ở `Tài liệu\RanhTay` trên máy anh/chị. Rảnh Tay không gửi dữ liệu về cho người phát hành (xem [Chính sách dữ liệu](CHINH-SACH-DU-LIEU.md)).
+- Bộ cài chưa có chữ ký số nên Windows SmartScreen sẽ cảnh báo. Kiểm mã SHA-256 như mục "Kiểm tra file" bên dưới trước khi bấm "Vẫn chạy".
+
 ## Tải về
 
 **[Tải bộ cài bản mới nhất](../../releases/latest)**: ở phần **Assets**, bấm vào file `RanhTay-CaiDat-<phiên bản>.exe`.
@@ -40,7 +49,7 @@ Mỗi bản có kèm file `.sha256.txt`. Trong PowerShell:
 Get-FileHash .\RanhTay-CaiDat-0.13.0.exe -Algorithm SHA256
 ```
 
-Mã in ra phải trùng với mã trong file `.sha256.txt`.
+Mã in ra phải trùng với mã trong file `.sha256.txt`. Mã của từng bản cũng ghi ở phần mô tả bản trong [Releases](../../releases) và trong [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md); ba chỗ phải giống nhau.
 
 ## Báo lỗi, góp ý
 
