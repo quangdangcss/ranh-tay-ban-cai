@@ -2,6 +2,13 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.17.0 — 16/12/2026
+
+- **Bình luận seeding có mã sản phẩm và ảnh:** ở nhóm cho đăng bán, khi nick và nhóm đã qua 7 ngày đầu, bình luận trả lời đúng ý khách, cuối có câu mời ghé cửa hàng kèm địa chỉ, có thể nêu 1 mã sản phẩm hợp câu hỏi và kèm 1 ảnh của đúng sản phẩm đó. Danh mục sản phẩm (mã, tên, dùng cho chỗ nào, ảnh) anh/chị gửi cho Rảnh Tay trong trò chuyện. Thẻ duyệt hiện mã và ảnh; đổi mã hay ảnh thì phải duyệt lại. Nhóm khác giữ như cũ: không câu mời, không mã, không ảnh.
+- **Thẻ bình luận dễ đọc hơn:** hiện "Bài đang được bình luận nói gì" ở trên, "Bình luận đề xuất" ở dưới.
+- **Seeding đăng nhóm chỉ dùng bài đã duyệt:** bỏ các nút nhờ Rảnh Tay soạn bài mới cho nhóm; muốn đưa bài vào nhóm thì tích "Seeding hội nhóm" trên bài đã duyệt (đúng chữ, ảnh, video). Tùy chọn "Bài quảng cáo thường trực" đã ngừng.
+- **Mã SHA-256:** `RanhTay-CaiDat-0.17.0.exe`: `deaad45a671043f0688ba911ff020f5ecdc88a4d1f702369c3308953b64b9178`; `RanhTay-0.17.0-mac-arm64.dmg`: `14508eb722b8e00d05185030d723f1da6808623010cf7ecbe4f2db61b8a11e41`
+
 ## 0.16.0 — 16/12/2026
 
 - **Lịch xếp bài theo khung giờ đăng:** mục Cài đặt có khối "Khung giờ đăng mỗi ngày" (ngày thường, Chủ nhật riêng; ghi "nghỉ" thì Chủ nhật không xếp bài). Bài chờ duyệt được xếp vào các khung còn trống, một ngày nhiều bài. Rảnh Tay soạn bài (kể cả lượt tự chạy) ghi sẵn "Giờ dự kiến" theo khung; các nút duyệt điền sẵn giờ đó, anh/chị vẫn phải bấm duyệt thì bài mới được hẹn. Lần đầu mở bản này, bài đang chờ duyệt được xếp lại theo khung một lần.

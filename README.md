@@ -58,13 +58,13 @@ Tải bộ cài bản mới và bấm đúp (máy Mac: kéo RanhTay bản mới 
 Mỗi bản có kèm file `.sha256.txt`. Trong PowerShell:
 
 ```powershell
-Get-FileHash .\RanhTay-CaiDat-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\RanhTay-CaiDat-0.17.0.exe -Algorithm SHA256
 ```
 
 Trên máy Mac, trong Terminal:
 
 ```bash
-shasum -a 256 ~/Downloads/RanhTay-0.16.0-mac-arm64.dmg
+shasum -a 256 ~/Downloads/RanhTay-0.17.0-mac-arm64.dmg
 ```
 
 Mã in ra phải trùng với mã trong file `.sha256.txt`. Mã của từng bản cũng ghi ở phần mô tả bản trong [Releases](../../releases) và trong [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md); ba chỗ phải giống nhau.

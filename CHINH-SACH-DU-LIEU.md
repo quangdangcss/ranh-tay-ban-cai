@@ -25,6 +25,7 @@ Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `T�
 - Rảnh Tay **không lưu mật khẩu** Facebook, TikTok, Google hay bất kỳ tài khoản nào. Anh/chị tự đăng nhập trong Chrome của mình.
 - Gỡ Rảnh Tay thì chương trình bị xóa, **dữ liệu được giữ lại**. Muốn xóa hẳn, anh/chị tự xóa ba thư mục trên.
 - Từ bản 0.16.0, khi anh/chị bấm "Xóa bài" (hoặc nhờ Rảnh Tay bỏ một bài), ảnh, video **Rảnh Tay tạo** cho bài đó bị xóa hẳn khỏi máy nếu không còn bài nào khác dùng. Ảnh, video anh/chị tự đưa vào không bị xóa.
+- Từ bản 0.17.0, danh mục sản phẩm anh/chị gửi (mã, tên, ảnh) được lưu trong thư mục dữ liệu trên máy (`ho-so/san-pham.md`); ảnh sản phẩm chỉ được đăng kèm bình luận sau khi anh/chị duyệt đúng bình luận đó.
 
 ## 2. Khi nào dữ liệu rời khỏi máy
 
