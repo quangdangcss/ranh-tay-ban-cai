@@ -2,6 +2,12 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.14.0 — 16/12/2026
+
+- **Có bản cho máy Mac chip Apple** (M1 trở lên, macOS 12 trở lên): tải file `RanhTay-0.14.0-mac-arm64.dmg`, kéo vào Ứng dụng. Bản Mac chưa có chữ ký của Apple, lần mở đầu phải bấm "Vẫn mở" trong Cài đặt hệ thống (xem README). Khóa Gemini, GPT cất trong Keychain của máy Mac. Chưa hẹn được giờ đánh thức máy đang ngủ; muốn tắt Rảnh Tay thì vào Cài đặt → Thoát Rảnh Tay. Đây là bản Mac đầu tiên: gặp lỗi gì anh/chị báo ở Issues.
+- **Bài viết tự nhiên hơn:** Rảnh Tay viết như người trong nghề gõ trên điện thoại, bỏ các câu sáo kiểu văn máy ("Dưới đây là…", "Không chỉ… mà còn…", "Tóm lại", từ ngữ thổi phồng, dấu gạch dài, dấu `**`). Áp cho bài fanpage, bản Threads, Instagram, TikTok, Zalo, bài và bình luận seeding, kịch bản video, và cả bài Gemini viết.
+- **Mã SHA-256:** `RanhTay-CaiDat-0.14.0.exe`: `a06284c3f292abef5b34aa8e809ff4b26c49866db9de220e466ecb0156d8dbbe`; `RanhTay-0.14.0-mac-arm64.dmg`: `159364bb895b277223bc2217bfabe613eb89ee6ec7753eb9b5230099c0c80952`
+
 ## 0.13.0 — 14/12/2026
 
 - **Tab Quy trình** (thay tab Lịch tự động): ghép các việc thành một sơ đồ: tìm ý tưởng → viết bài → tạo ảnh, video, bản cho kênh khác → anh/chị duyệt → đăng → seeding hội nhóm → báo cáo. Mỗi bước ghi rõ dùng công cụ gì. Có sẵn 4 mẫu, hẹn giờ cho quy trình tự chạy hoặc bấm "Chạy ngay". Quy trình nào cũng dừng ở bước "Anh/chị duyệt": không đăng gì khi anh/chị chưa duyệt.

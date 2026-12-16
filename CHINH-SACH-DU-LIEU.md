@@ -17,6 +17,8 @@ Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.1
 | Sổ duyệt (bài nào anh/chị đã bấm duyệt, hẹn giờ lúc nào) | `%LOCALAPPDATA%\RanhTay` |
 | Ghi nhận anh/chị đã đồng ý Điều khoản sử dụng (phiên bản điều khoản, thời điểm) | `%APPDATA%\RanhTay\dong-y-dieu-khoan.json` (từ bản 0.11.0) |
 
+Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `Tài liệu/RanhTay`; khóa API, mã bot Telegram, sổ duyệt và ghi nhận đồng ý điều khoản ở `~/Library/Application Support/RanhTay`. File khóa được mã hóa, chìa để mở cất trong **Keychain** của tài khoản macOS (chỉ tài khoản Mac của anh/chị mở được).
+
 - Khóa API **không** nằm trong thư mục dữ liệu, không lên Google Drive hay Google Sheet, và Claude chạy trong Rảnh Tay không được phép đọc khóa.
 - Rảnh Tay **không lưu mật khẩu** Facebook, TikTok, Google hay bất kỳ tài khoản nào. Anh/chị tự đăng nhập trong Chrome của mình.
 - Gỡ Rảnh Tay thì chương trình bị xóa, **dữ liệu được giữ lại**. Muốn xóa hẳn, anh/chị tự xóa ba thư mục trên.
@@ -40,7 +42,7 @@ Khi Rảnh Tay đọc trang, nhóm, bình luận công khai để tìm ý tưở
 
 ## 4. Bảo vệ dữ liệu
 
-Rảnh Tay có các biện pháp cơ bản (khóa mã hóa bằng DPAPI, không đưa khóa và mật khẩu vào lời nhắc gửi Claude, máy chủ nội bộ chỉ nghe trên máy). Tuy vậy, an toàn của dữ liệu phụ thuộc chủ yếu vào máy tính của anh/chị. Anh/chị tự đặt mật khẩu Windows, cài phần mềm diệt virus, sao lưu thư mục `Tài liệu\RanhTay` và không cho người lạ dùng máy. Tác giả không chịu trách nhiệm khi dữ liệu bị mất hay bị lộ (Điều khoản sử dụng, mục 6).
+Rảnh Tay có các biện pháp cơ bản (khóa mã hóa bằng DPAPI trên Windows, Keychain trên Mac, không đưa khóa và mật khẩu vào lời nhắc gửi Claude, máy chủ nội bộ chỉ nghe trên máy). Tuy vậy, an toàn của dữ liệu phụ thuộc chủ yếu vào máy tính của anh/chị. Anh/chị tự đặt mật khẩu Windows, cài phần mềm diệt virus, sao lưu thư mục `Tài liệu\RanhTay` và không cho người lạ dùng máy. Tác giả không chịu trách nhiệm khi dữ liệu bị mất hay bị lộ (Điều khoản sử dụng, mục 6).
 
 ## 5. Thay đổi chính sách
 

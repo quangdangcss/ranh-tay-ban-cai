@@ -17,11 +17,14 @@ Rảnh Tay do **Lê Quang Đăng** làm và phát hành, cá nhân tại Việt 
 
 ## Tải về
 
-**[Tải bộ cài bản mới nhất](../../releases/latest)**: ở phần **Assets**, bấm vào file `RanhTay-CaiDat-<phiên bản>.exe`.
+**[Tải bộ cài bản mới nhất](../../releases/latest)**: ở phần **Assets**, bấm vào:
+
+- máy **Windows**: file `RanhTay-CaiDat-<phiên bản>.exe`;
+- máy **Mac chip Apple** (M1 trở lên, macOS 12 trở lên): file `RanhTay-<phiên bản>-mac-arm64.dmg` (có từ bản 0.14.0). Máy Mac chip Intel chưa cài được.
 
 Cần có:
 
-- Windows 10 hoặc 11;
+- Windows 10 hoặc 11, hoặc máy Mac chip Apple;
 - một gói Claude (Pro trở lên) của chính anh/chị;
 - Google Chrome (để Rảnh Tay đọc trang và đăng bài bằng tài khoản anh/chị đã đăng nhập).
 
@@ -37,16 +40,31 @@ Bảy bước thiết lập: kiểm tra máy · hồ sơ doanh nghiệp · logo,
 
 ![Thanh tiến độ 7 bước thiết lập](anh/thiet-lap-7-chang.jpg)
 
+### Cài trên máy Mac
+
+1. Bấm đúp file `.dmg`, kéo biểu tượng **RanhTay** vào thư mục **Ứng dụng (Applications)**. Đừng mở thẳng từ trong file `.dmg`.
+2. Mở **RanhTay** trong Ứng dụng. Bản Mac chưa có chữ ký của Apple nên lần đầu macOS chặn: bấm **Xong**, rồi vào quả táo → **Cài đặt hệ thống** → **Quyền riêng tư và bảo mật**, kéo xuống phần **Bảo mật**, bấm **Vẫn mở** ở dòng "RanhTay đã bị chặn", nhập mật khẩu máy, bấm **Mở**. Chỉ làm một lần.
+3. macOS hỏi cho Rảnh Tay dùng thư mục **Tài liệu**: bấm **Cho phép** (dữ liệu nằm ở `Tài liệu/RanhTay`).
+4. Làm tiếp như máy Windows từ màn **Chuẩn bị máy**.
+
+Khác với Windows: không có biểu tượng ở thanh menu (đóng cửa sổ thì Rảnh Tay vẫn chạy ngầm; muốn tắt vào **Cài đặt → Thoát Rảnh Tay**); chưa hẹn được giờ đánh thức máy đang ngủ, nên vào giờ có lịch để máy cắm sạc và không gập máy.
+
 ## Cập nhật
 
-Tải bộ cài bản mới và bấm đúp. Dữ liệu được giữ nguyên. Xem có gì mới ở [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md).
+Tải bộ cài bản mới và bấm đúp (máy Mac: kéo RanhTay bản mới vào Ứng dụng, chọn **Thay thế**). Dữ liệu được giữ nguyên. Xem có gì mới ở [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md).
 
 ## Kiểm tra file
 
 Mỗi bản có kèm file `.sha256.txt`. Trong PowerShell:
 
 ```powershell
-Get-FileHash .\RanhTay-CaiDat-0.13.0.exe -Algorithm SHA256
+Get-FileHash .\RanhTay-CaiDat-0.14.0.exe -Algorithm SHA256
+```
+
+Trên máy Mac, trong Terminal:
+
+```bash
+shasum -a 256 ~/Downloads/RanhTay-0.14.0-mac-arm64.dmg
 ```
 
 Mã in ra phải trùng với mã trong file `.sha256.txt`. Mã của từng bản cũng ghi ở phần mô tả bản trong [Releases](../../releases) và trong [Nhật ký thay đổi](NHAT-KY-THAY-DOI.md); ba chỗ phải giống nhau.

@@ -5,7 +5,8 @@ Bộ cài Rảnh Tay có kèm các phần mềm dưới đây. Mỗi phần mề
 ## FFmpeg
 
 - **Dùng để:** xuất video (ghép cảnh, giọng đọc, nhạc nền thành file mp4).
-- **Nằm ở:** `app\07-Dung-video\ffmpeg\ffmpeg.exe` trong thư mục cài Rảnh Tay.
+- **Nằm ở:** `app\07-Dung-video\ffmpeg\ffmpeg.exe` trong thư mục cài Rảnh Tay (Windows); `RanhTay.app/Contents/Resources/app/07-Dung-video/ffmpeg/ffmpeg` (Mac, từ bản 0.14.0).
+- **Bản kèm trong bản Mac 0.14.0:** FFmpeg 9.1, bản dựng tĩnh macOS arm64 của Martin Riedl (https://ffmpeg.martin-riedl.de), phát hành nguyên bản, chỉ thêm chữ ký ad-hoc để chạy được trên máy chip Apple.
 - **Bản kèm trong Rảnh Tay 0.10.0:** FFmpeg 9.1, bản dựng "full" của gyan.dev (https://www.gyan.dev/ffmpeg/builds/).
 - **Giấy phép:** GNU General Public License phiên bản 3 (GPL v3), toàn văn tại https://www.gnu.org/licenses/gpl-3.0.html.
 - **Bản quyền:** Copyright (c) 2000-2026 the FFmpeg developers. Trang chủ: https://ffmpeg.org.
@@ -15,7 +16,7 @@ Bộ cài Rảnh Tay có kèm các phần mềm dưới đây. Mỗi phần mề
 ## Node.js
 
 - **Dùng để:** chạy phần lõi của Rảnh Tay.
-- **Nằm ở:** `node\node.exe` trong thư mục cài Rảnh Tay.
+- **Nằm ở:** `node\node.exe` trong thư mục cài Rảnh Tay (Windows); `Contents/Resources/node/node` trong RanhTay.app (Mac, bản macOS arm64 cùng số bản).
 - **Bản kèm trong Rảnh Tay 0.10.0:** Node.js v26.13.1.
 - **Giấy phép:** MIT, cùng giấy phép của các thành phần mà Node.js đóng gói sẵn, toàn văn tại https://github.com/nodejs/node/blob/main/LICENSE.
 - **Bản quyền:** Copyright Node.js contributors. All rights reserved. Trang chủ: https://nodejs.org.
