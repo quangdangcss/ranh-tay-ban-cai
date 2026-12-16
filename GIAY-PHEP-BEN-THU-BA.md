@@ -45,4 +45,6 @@ IN THE SOFTWARE.
 
 ## Phần mềm anh/chị tự cài, không nằm trong bộ cài
 
+**VieNeu-TTS** (giọng đọc tiếng Việt cho video, từ bản 0.15.0): không nằm trong bộ cài. Khi anh/chị bấm "Cài VieNeu" trong màn Giọng đọc video, Rảnh Tay tạo một môi trường Python riêng trên máy và cài gói `vieneu` từ PyPI (kho gói Python chính thức); mô hình giọng do gói này tải về từ nơi phát hành của tác giả VieNeu. Mã nguồn và mô hình dùng theo giấy phép Apache-2.0 (dùng cho kinh doanh được). Rảnh Tay cần Python 3.10 trở lên, anh/chị tự cài nếu máy chưa có.
+
 Rảnh Tay làm việc cùng các phần mềm và dịch vụ sau nhưng **không** phát hành lại chúng: Claude Code (Anthropic), Google Chrome và tiện ích Claude cho Chrome, Microsoft Windows và .NET Framework, Microsoft Edge (cửa sổ app). Màn Chuẩn bị có thể giúp tải Claude Code từ trang chính thức của Anthropic. Mỗi phần mềm theo điều khoản của nhà cung cấp.

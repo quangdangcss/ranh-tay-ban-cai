@@ -2,6 +2,15 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.15.0 — 16/12/2026
+
+- **Giọng đọc video VieNeu, miễn phí:** màn Giọng đọc video cho chọn nguồn giọng VieNeu (chạy ngay trên máy, không tốn phí, giọng Việt tự nhiên) hoặc GPT. Có 25 giọng, mặc định "Trúc Ly", có nút nghe thử. Máy chưa có VieNeu thì app đề xuất cài: cần Python 3.10 trở lên, khoảng 2 GB ổ đĩa, mất 10–30 phút; chỉ cài khi anh/chị bấm "Cài VieNeu". Giọng VieNeu hơi nhanh, chưa chỉnh được tốc độ.
+- **Quét ý tưởng tốn ít lượt dùng Claude hơn:** Rảnh Tay lấy số liệu bài trên Facebook bằng một đoạn đọc gọn thay cho đọc cả trang (chỉ đọc, không bấm gì, không lấy tên người); nhớ mốc từng trang trong 14 ngày nên lần sau chỉ đọc bài mới; chấm điểm trước rồi mới đọc bình luận (10–15 bình luận mỗi bài); trang đã lâu không đăng bài mới thì dừng sớm và báo anh/chị.
+- **Xem lượt dùng Claude:** mỗi lượt Rảnh Tay chạy được ghi số token và chi phí ước tính; mục Cài đặt có dòng "7 ngày qua".
+- **Nút "Xóa bài"** ở cuối thẻ bài: hỏi lại rồi chuyển mọi bản chưa đăng sang mục "Đã bỏ", hủy lịch hẹn nếu có. File bài vẫn còn trên máy, chọn lọc "Đã bỏ" là xem lại được.
+- **Bài nhiều kênh chỉ còn một nút duyệt:** mỗi tab chỉ còn ô giờ đăng, anh/chị đổi giờ ở đó rồi bấm "Duyệt cả bài".
+- **Mã SHA-256:** `RanhTay-CaiDat-0.15.0.exe`: `0067cc6eaaded2ce1938858e9ad5fa60e74fd67d708ba4100bc945379e3dc084`; `RanhTay-0.15.0-mac-arm64.dmg`: `f133c5e0078ee1e7b59bc522ec72988fc2163a6914b23399f659f831c97054fd`
+
 ## 0.14.0 — 16/12/2026
 
 - **Có bản cho máy Mac chip Apple** (M1 trở lên, macOS 12 trở lên): tải file `RanhTay-0.14.0-mac-arm64.dmg`, kéo vào Ứng dụng. Bản Mac chưa có chữ ký của Apple, lần mở đầu phải bấm "Vẫn mở" trong Cài đặt hệ thống (xem README). Khóa Gemini, GPT cất trong Keychain của máy Mac. Chưa hẹn được giờ đánh thức máy đang ngủ; muốn tắt Rảnh Tay thì vào Cài đặt → Thoát Rảnh Tay. Đây là bản Mac đầu tiên: gặp lỗi gì anh/chị báo ở Issues.

@@ -16,6 +16,8 @@ Có hiệu lực từ ngày 13/12/2026, áp dụng cho Rảnh Tay từ bản 0.1
 | Khóa API (Gemini, GPT), mã bot Telegram | `%APPDATA%\RanhTay`, mã hóa bằng DPAPI của Windows (chỉ tài khoản Windows của anh/chị mở được) |
 | Sổ duyệt (bài nào anh/chị đã bấm duyệt, hẹn giờ lúc nào) | `%LOCALAPPDATA%\RanhTay` |
 | Ghi nhận anh/chị đã đồng ý Điều khoản sử dụng (phiên bản điều khoản, thời điểm) | `%APPDATA%\RanhTay\dong-y-dieu-khoan.json` (từ bản 0.11.0) |
+| Nhật ký token: mỗi lượt Rảnh Tay chạy dùng bao nhiêu token, chi phí ước tính, việc gì (không chứa nội dung bài hay tin nhắn) | `Tài liệu\RanhTay\_app\nhat-ky-token.jsonl` (từ bản 0.15.0) |
+| Giọng đọc VieNeu (môi trường Python và mô hình giọng, chỉ có khi anh/chị bấm Cài VieNeu) | `%LOCALAPPDATA%\RanhTay\vieneu-venv` (Mac: `~/Library/Application Support/RanhTay/vieneu-venv`) (từ bản 0.15.0) |
 
 Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `Tài liệu/RanhTay`; khóa API, mã bot Telegram, sổ duyệt và ghi nhận đồng ý điều khoản ở `~/Library/Application Support/RanhTay`. File khóa được mã hóa, chìa để mở cất trong **Keychain** của tài khoản macOS (chỉ tài khoản Mac của anh/chị mở được).
 
@@ -33,6 +35,8 @@ Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `T�
 | **Google Drive, Google Sheets** | Bài, ảnh, video, bản sao lưu hồ sơ | Chỉ khi anh/chị nối Drive hoặc Sheet |
 | **Telegram** | Bài cần duyệt, thông báo; từ bản 0.12.0 thêm câu trả lời của Rảnh Tay cho lệnh và câu hỏi anh/chị (hoặc người anh/chị cho phép) nhắn tới bot | Chỉ khi anh/chị tự ghép bot Telegram trong app |
 | **Facebook, TikTok, Instagram, Threads, Zalo…** | Bài, bình luận, ảnh, video anh/chị đã duyệt đăng | Chỉ khi anh/chị duyệt hoặc hẹn đăng |
+
+Giọng đọc VieNeu (từ bản 0.15.0) chạy ngay trên máy: lời đọc của video **không** gửi đi đâu. Lúc cài, máy chỉ tải về mã nguồn và mô hình giọng, không gửi dữ liệu của anh/chị.
 
 Tác giả không đứng giữa các luồng này và không kiểm soát việc các nhà cung cấp lưu trữ, dùng hay xử lý dữ liệu. Anh/chị nên đọc chính sách của từng nhà cung cấp.
 
