@@ -24,6 +24,7 @@ Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `T�
 - Khóa API **không** nằm trong thư mục dữ liệu, không lên Google Drive hay Google Sheet, và Claude chạy trong Rảnh Tay không được phép đọc khóa.
 - Rảnh Tay **không lưu mật khẩu** Facebook, TikTok, Google hay bất kỳ tài khoản nào. Anh/chị tự đăng nhập trong Chrome của mình.
 - Gỡ Rảnh Tay thì chương trình bị xóa, **dữ liệu được giữ lại**. Muốn xóa hẳn, anh/chị tự xóa ba thư mục trên.
+- Từ bản 0.16.0, khi anh/chị bấm "Xóa bài" (hoặc nhờ Rảnh Tay bỏ một bài), ảnh, video **Rảnh Tay tạo** cho bài đó bị xóa hẳn khỏi máy nếu không còn bài nào khác dùng. Ảnh, video anh/chị tự đưa vào không bị xóa.
 
 ## 2. Khi nào dữ liệu rời khỏi máy
 

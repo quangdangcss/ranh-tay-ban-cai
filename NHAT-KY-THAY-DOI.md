@@ -2,6 +2,14 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.16.0 — 16/12/2026
+
+- **Lịch xếp bài theo khung giờ đăng:** mục Cài đặt có khối "Khung giờ đăng mỗi ngày" (ngày thường, Chủ nhật riêng; ghi "nghỉ" thì Chủ nhật không xếp bài). Bài chờ duyệt được xếp vào các khung còn trống, một ngày nhiều bài. Rảnh Tay soạn bài (kể cả lượt tự chạy) ghi sẵn "Giờ dự kiến" theo khung; các nút duyệt điền sẵn giờ đó, anh/chị vẫn phải bấm duyệt thì bài mới được hẹn. Lần đầu mở bản này, bài đang chờ duyệt được xếp lại theo khung một lần.
+- **Xóa bài thì xóa luôn ảnh, video Rảnh Tay tạo cho bài:** hộp hỏi lại ghi rõ số file sẽ bị xóa hẳn, không lấy lại được. Chỉ xóa khi mọi bài dùng file đó đều đã bỏ; ảnh, video anh/chị tự đưa vào, logo, poster mẫu không bao giờ bị xóa. Lần đầu mở bản này, app dọn một lượt ảnh, video Rảnh Tay tạo cho các bài đã bỏ từ trước (theo đúng quy tắc trên).
+- **Ngân hàng ý tưởng chia 3 tab:** "Ý tưởng bài viết", "Ý tưởng ảnh, video", "Dùng chung", có số đếm. Bỏ hàng bộ lọc, chỉ hiện ý chưa dùng. Ý ảnh, video có nút "Làm video". Ý cũ được tự xếp theo kênh và chủ đề, không rõ thì vào "Dùng chung".
+- **Khối ảnh chỉ hiện ảnh tạo hôm nay:** nút "Xem tất cả ảnh" mở thư mục ảnh trên máy.
+- **Mã SHA-256:** `RanhTay-CaiDat-0.16.0.exe`: `03a3c4d75fb9b7050aeaa3c13591e2745130a8047eba36feb9d2ec742c5a76bb`; `RanhTay-0.16.0-mac-arm64.dmg`: `e23d93c7aef9f5393fa4e5793fe26a64ca1dd7319beb7992cc73fa5130850ea4`
+
 ## 0.15.0 — 16/12/2026
 
 - **Giọng đọc video VieNeu, miễn phí:** màn Giọng đọc video cho chọn nguồn giọng VieNeu (chạy ngay trên máy, không tốn phí, giọng Việt tự nhiên) hoặc GPT. Có 25 giọng, mặc định "Trúc Ly", có nút nghe thử. Máy chưa có VieNeu thì app đề xuất cài: cần Python 3.10 trở lên, khoảng 2 GB ổ đĩa, mất 10–30 phút; chỉ cài khi anh/chị bấm "Cài VieNeu". Giọng VieNeu hơi nhanh, chưa chỉnh được tốc độ.
