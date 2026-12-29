@@ -2,6 +2,14 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.18.0 — 29/12/2026
+
+- **Tải video có sẵn lên app:** màn Ảnh và video có nút "Tải video lên" (chọn một hay nhiều video, có hiện phần trăm). Cũng có thể đính kèm hoặc kéo thả video vào khung trò chuyện. Nhận file mp4, mov, webm, tối đa 300MB mỗi video; file khác loại (avi, mkv…) thì đổi sang mp4 trước. Video nằm trong thư mục `video` trên máy anh/chị. Dưới mỗi video chưa gắn bài có nút "Viết bài cho video này": anh/chị viết thêm video nói về gì (Rảnh Tay không xem được nội dung video), Rảnh Tay soạn bài kèm video đó; bài vẫn phải được anh/chị duyệt mới đăng. Rảnh Tay không cắt, không sửa video anh/chị đưa vào và không xóa khi bỏ bài; chưa có nút xóa video trong app, muốn xóa thì xóa file trong thư mục `video`.
+- **Bỏ phần làm video AI:** Rảnh Tay chỉ còn làm video graphic (video ngắn dựng từ chữ, ảnh, logo và màu của doanh nghiệp). Các nút và hướng dẫn làm video AI qua Google Flow đã gỡ; việc video AI cũ đang dở vẫn hiện trong bảng "Video đang làm".
+- **Bình luận seeding nhiều dòng:** nếu quy định riêng của doanh nghiệp có dòng `Bố cục bình luận: nhieu-dong`, bình luận được viết thành 2–3 đoạn ngắn và đăng đúng chỗ xuống dòng. Không có dòng đó thì bình luận vẫn một đoạn như cũ. Sửa chỗ xuống dòng sau khi duyệt thì phải duyệt lại. Đăng nhiều dòng chậm hơn một chút.
+- **Quy định riêng dài không còn bị cắt:** Rảnh Tay đọc được quy định riêng dài gấp khoảng hai lần trước (khoảng 6.500 ký tự) trong mỗi lượt làm việc.
+- **Mã SHA-256:** `RanhTay-CaiDat-0.18.0.exe`: `c97aeb57d952bb92db26ecb51bb1d4d7b98cc3df87e1bd5965f83290ac73d940`; `RanhTay-0.18.0-mac-arm64.dmg`: `3daaa692fa751ddd49156994fb22b8877da97da1c127c3e69d1d8dc3ecd7c489`
+
 ## 0.17.0 — 16/12/2026
 
 - **Bình luận seeding có mã sản phẩm và ảnh:** ở nhóm cho đăng bán, khi nick và nhóm đã qua 7 ngày đầu, bình luận trả lời đúng ý khách, cuối có câu mời ghé cửa hàng kèm địa chỉ, có thể nêu 1 mã sản phẩm hợp câu hỏi và kèm 1 ảnh của đúng sản phẩm đó. Danh mục sản phẩm (mã, tên, dùng cho chỗ nào, ảnh) anh/chị gửi cho Rảnh Tay trong trò chuyện. Thẻ duyệt hiện mã và ảnh; đổi mã hay ảnh thì phải duyệt lại. Nhóm khác giữ như cũ: không câu mời, không mã, không ảnh.
