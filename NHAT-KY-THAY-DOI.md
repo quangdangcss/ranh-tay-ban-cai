@@ -2,6 +2,11 @@
 
 Bản mới nhất ở trên cùng. Tải bộ cài ở mục [Releases](../../releases/latest).
 
+## 0.19.0 — 02/01/2027
+
+- **Dùng được khóa Gamikey để tạo ảnh:** khóa mua ở Gamikey AI API (gamikey.com/ai-api, dạng `sk-` kèm 64 ký tự) dán vào ô khóa GPT trong Cài đặt như khóa GPT thường, không phải nhập thêm gì. Rảnh Tay nhận ra khóa Gamikey và gọi máy chủ của Gamikey (ai.gamikey.com) thay cho OpenAI; mục Cài đặt ghi "qua Gamikey". Bản trước báo khóa này không đúng. Khi dùng khóa Gamikey, nội dung gửi đi để tạo ảnh (đề bài, logo, ảnh gửi kèm) đi qua máy chủ của Gamikey, theo chính sách của Gamikey. Tạo ảnh qua Gamikey có lúc chậm hơn, Rảnh Tay chờ tối đa 5 phút mỗi ảnh. Giọng đọc GPT cho video chưa được thử với khóa Gamikey; cần giọng đọc thì dùng VieNeu hoặc khóa OpenAI chính hãng.
+- **Mã SHA-256:** `RanhTay-CaiDat-0.19.0.exe`: `2976b61a520ca23a0c2b67d2fb8ea4d394e228148c665f4fc7dd853f35000bed`; `RanhTay-0.19.0-mac-arm64.dmg`: `8ffc321034e4b10f4e2d5c82fd3262f725e6b9a9bf1c1760e78d7a21b06fa133`
+
 ## 0.18.0 — 29/12/2026
 
 - **Tải video có sẵn lên app:** màn Ảnh và video có nút "Tải video lên" (chọn một hay nhiều video, có hiện phần trăm). Cũng có thể đính kèm hoặc kéo thả video vào khung trò chuyện. Nhận file mp4, mov, webm, tối đa 300MB mỗi video; file khác loại (avi, mkv…) thì đổi sang mp4 trước. Video nằm trong thư mục `video` trên máy anh/chị. Dưới mỗi video chưa gắn bài có nút "Viết bài cho video này": anh/chị viết thêm video nói về gì (Rảnh Tay không xem được nội dung video), Rảnh Tay soạn bài kèm video đó; bài vẫn phải được anh/chị duyệt mới đăng. Rảnh Tay không cắt, không sửa video anh/chị đưa vào và không xóa khi bỏ bài; chưa có nút xóa video trong app, muốn xóa thì xóa file trong thư mục `video`.

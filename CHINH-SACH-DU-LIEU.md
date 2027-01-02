@@ -33,6 +33,7 @@ Trên **máy Mac** (từ bản 0.14.0): dữ liệu doanh nghiệp vẫn ở `T�
 |---|---|---|
 | **Anthropic (Claude, Claude Code)** | Tin nhắn của anh/chị, hồ sơ doanh nghiệp, bộ nhớ và quy định riêng, nội dung bài, file anh/chị gửi kèm, nội dung trang web và mạng xã hội Rảnh Tay đọc giúp | Mỗi lượt Rảnh Tay làm việc, bằng tài khoản Claude của anh/chị |
 | **OpenAI (GPT)** | Nội dung bài và yêu cầu thiết kế để tạo poster (một hoặc nhiều ảnh cho một bài); logo, ảnh trong Kho ảnh và poster mẫu gửi kèm khi vẽ; lời đọc để tạo giọng cho video; poster mẫu khi rút phong cách | Chỉ khi anh/chị đã dán khóa GPT và dùng các tính năng này |
+| **Gamikey (cổng trung gian tới GPT)** | Đúng những thứ ở dòng OpenAI (GPT) phía trên, đi qua máy chủ của Gamikey (ai.gamikey.com) thay cho máy chủ OpenAI | Từ bản 0.19.0: chỉ khi khóa anh/chị dán vào ô GPT là khóa Gamikey. Dùng khóa OpenAI chính hãng thì không có gì gửi tới Gamikey |
 | **Google Gemini** | Dàn ý và bản nháp bài do Rảnh Tay soạn (gồm thông tin được nói công khai trong hồ sơ doanh nghiệp) để Gemini viết bài chính; nội dung, ý tưởng để viết thêm một bản bài | Từ bản 0.11.0: khi anh/chị đã dán khóa Gemini, mỗi bài mới được gửi Gemini viết. Không dán khóa Gemini thì không gửi gì |
 | **Google Drive, Google Sheets** | Bài, ảnh, video, bản sao lưu hồ sơ | Chỉ khi anh/chị nối Drive hoặc Sheet |
 | **Telegram** | Bài cần duyệt, thông báo; từ bản 0.12.0 thêm câu trả lời của Rảnh Tay cho lệnh và câu hỏi anh/chị (hoặc người anh/chị cho phép) nhắn tới bot | Chỉ khi anh/chị tự ghép bot Telegram trong app |
